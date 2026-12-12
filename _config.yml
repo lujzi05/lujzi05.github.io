@@ -1,0 +1,18 @@
+title: lujzi05
+description: Personal academic website
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://lujzi05.github.io" # the base hostname & protocol for your site
+
+# Build settings
+markdown: kramdown
+theme: minima # Using minima as a base, or we can go custom. Minima is easy for GitHub Pages.
+plugins:
+  - jekyll-feed
+
+exclude:
+  - .jekyll-cache/
+  - .jekyll-metadata
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
